@@ -1,58 +1,23 @@
-<<<<<<< HEAD
-import "./App.css";
-import AboutUs from './About/AboutUs'
-import Footer from './Footer/Footer'
-import Gallary from './Gallary/Gallary'
-import HeroSection from './HeroSection/HeroSection'
-import Navbar from './Navbar/Navbar'
-import OurMenu from './OurMenu/OurMenu'
-import Reservation from './Reservation/Reservation'
+import About from './About/About.jsx';
+import CTA from './CTA/CTA.jsx';
+import Footer from './Footer/Footer.jsx';
+import HeroSection from './Herosection/Herosection.jsx'
+import OurDestination from './OurDestinations/OurDestination.jsx';
+import OurTravelerSay from './OurTravelerSay/OurTravelerSay.jsx';
+import WhyChooseUs from './WhyChooseUs/WhyChooseUs.jsx';
 
 function App() {
   return (
     <>
-    <div className="background">
-      <Navbar/>
-      <HeroSection/>
-    </div>
-    <OurMenu/>
-    <AboutUs/>
-    <Reservation/>
-    <Gallary/>
-    <Footer/>
-   </> 
+      <HeroSection />
+      <About/>
+      <OurDestination/>
+      <WhyChooseUs/>
+      <OurTravelerSay/>
+      <CTA/>
+      <Footer/>
+    </>
   );
 }
 export default App;
 
-  
-=======
-import Category from "./Category/Category"
-import Footer from "./Footer/Footer"
-import HeroSection from "./HeroSection/HeroSection"
-import Navbar from "./Navbar/Navbar"
-import OurCustomerSay from "./OurCustomeurSay/OurCustomerSay"
-import Product from "./Product/Product"
-import TopNavbar from "./TopNavbar/TopNavbar"
-import TopSellingProduct from "./TopSellingProduct/TopSellingProduct"
-import WhyShopFN from "./WhyShopFN/WhyShopFN"
-
-
-const App = () => {
-  return (
-    <>
-        <TopNavbar/>  
-        <Navbar/>  
-        <HeroSection/>
-        <Category/>
-        <Product/>
-        <TopSellingProduct/>
-        <WhyShopFN/>
-        <OurCustomerSay/>
-        <Footer/>
-    </>
-  )
-}
-
-export default App
->>>>>>> b8f45f5 (update project)

@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "name": "project-2",
-=======
-  "name": "project-4",
->>>>>>> b8f45f5 (update project)
+  "name": "travelgo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -14,25 +10,21 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-<<<<<<< HEAD
-    "lucide-react": "^1.61.0",
-=======
-    "lucide-react": "^1.64.0",
->>>>>>> b8f45f5 (update project)
+    "@tailwindcss/vite": "^4.3.5",
+    "lucide-react": "^1.87.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "eslint": "^10.13.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-react-refresh": "^0.5.7",
-    "globals": "^17.13.0",
-    "vite": "^8.3.4"
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "vite": "^8.4.0"
   }
 }
