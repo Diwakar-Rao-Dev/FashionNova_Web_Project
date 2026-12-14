@@ -1,23 +1,26 @@
-import About from './About/About.jsx';
-import CTA from './CTA/CTA.jsx';
-import Footer from './Footer/Footer.jsx';
-import HeroSection from './Herosection/Herosection.jsx'
-import OurDestination from './OurDestinations/OurDestination.jsx';
-import OurTravelerSay from './OurTravelerSay/OurTravelerSay.jsx';
-import WhyChooseUs from './WhyChooseUs/WhyChooseUs.jsx';
+import Category from './Category/Category';
+import Footer from './Footer/Footer'
+import HeroSection from './HeroSection/HeroSection'
+import Navbar from './Navbar/Navbar'
+import OurCustomerSay from './OurCustomerSay/OurCustomerSay';
+import TopNavbar from "./TopNavbar/TopNavbar";
+import TopSellingProduct from './TopSellinggProduct/TopSellingProduct';
+import TrendingProduct from './TrendingProduct/TrendingProduct';
+import WhyShop from './WhyShop/WhyShop';
 
 function App() {
   return (
     <>
-      <HeroSection />
-      <About/>
-      <OurDestination/>
-      <WhyChooseUs/>
-      <OurTravelerSay/>
-      <CTA/>
-      <Footer/>
+    <TopNavbar/>
+    <Navbar/>
+    <HeroSection/>
+    <Category/>
+    <TrendingProduct/>
+    <TopSellingProduct/>
+    <WhyShop/>
+    <OurCustomerSay/>
+    <Footer/>
     </>
   );
 }
 export default App;
-

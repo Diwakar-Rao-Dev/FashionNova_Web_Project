@@ -1,5 +1,5 @@
 {
-  "name": "travelgo",
+  "name": "fashionnova",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,8 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.5",
-    "lucide-react": "^1.87.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "lucide-react": "^1.61.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5"
