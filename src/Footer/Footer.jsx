@@ -63,7 +63,7 @@ const Footer = () => {
             <div className="text-white">
               <h3 className="font-bold">Follow Us</h3>
 
-              <div className="flex p-1">
+              <div className="flex gap-2 p-1">
                 <Video />
                 <CircleFadingPlay />
                 <Bird />
