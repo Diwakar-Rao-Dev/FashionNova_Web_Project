@@ -1,4 +1,4 @@
-import HeroImage from "../asset/HeroImage.jpg"
+import HeroImage from "../assets/HeroImage.jpg"
 import { RotateCcw, TruckElectric } from "lucide-react"
 
 const HeroSection = () => {
